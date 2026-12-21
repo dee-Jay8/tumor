@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Streamlit secrets (never commit keys)
+.streamlit/secrets.toml
+
+# Note: do NOT ignore unet_segmentation_final.pth (~25 MB, under GitHub's 100 MB limit)
